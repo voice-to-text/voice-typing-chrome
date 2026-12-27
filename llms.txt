@@ -1,0 +1,60 @@
+# Voice Typing in Any Website with AI Punctuation
+
+> Dictate directly into Gmail, Slack, Notion, EHRs, and any Chrome input field with automatic punctuation and AI speech cleanup.
+
+## Primary links
+- Chrome Web Store: https://chromewebstore.google.com/detail/edcdiopgodhpogimhkpaoliohjcehjnj?utm_source=github_llms&utm_medium=llms_txt&utm_campaign=voice-to-text__voice-typing-chrome
+- Guides & Directory: https://voice-to-text.github.io/voice-typing-chrome/
+- Alternatives Hub: https://voice-to-text.github.io/voice-typing-chrome/compare/
+- GitHub Repository: https://github.com/voice-to-text/voice-typing-chrome
+- Sitemap: https://voice-to-text.github.io/voice-typing-chrome/sitemap.xml
+
+## Alternatives & comparisons
+- [Lightweight Chrome Alternative to Wispr Flow](https://voice-to-text.github.io/voice-typing-chrome/compare/wispr-flow-alternative/)
+- [Modern Browser Alternative to Dragon Dictation](https://voice-to-text.github.io/voice-typing-chrome/compare/dragon-anywhere-alternative/)
+- [Voice Typing Beyond Google Docs (Works on Every Site)](https://voice-to-text.github.io/voice-typing-chrome/compare/google-docs-voice-typing/)
+- [Stop Copy-Pasting From SpeechTexter Tabs](https://voice-to-text.github.io/voice-typing-chrome/compare/speechtexter-alternative/)
+- [Dictation AI vs Voicy (usevoicy.com)](https://voice-to-text.github.io/voice-typing-chrome/compare/voicy-usevoicy-com-alternative/)
+- [Dictation AI vs VoiceDash](https://voice-to-text.github.io/voice-typing-chrome/compare/voicedash-alternative/)
+
+## Popular entity guides
+- [Voice Typing & AI Dictation for Gmail in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/gmail/)
+- [Voice Typing & AI Dictation for Google Docs in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/google-docs/)
+- [Voice Typing & AI Dictation for Slack in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/slack/)
+- [Voice Typing & AI Dictation for Notion in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/notion/)
+- [Voice Typing & AI Dictation for Jira in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/jira/)
+- [Voice Typing & AI Dictation for HubSpot in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/hubspot/)
+- [Voice Typing & AI Dictation for Salesforce in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/salesforce/)
+- [Voice Typing & AI Dictation for Zendesk in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/zendesk/)
+- [Voice Typing & AI Dictation for Epic EHR in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/epic-ehr/)
+- [Voice Typing & AI Dictation for Athenahealth in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/athenahealth/)
+- [Voice Typing & AI Dictation for SimplePractice in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/simplepractice/)
+- [Voice Typing & AI Dictation for TherapyNotes in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/therapynotes/)
+- [Voice Typing & AI Dictation for Jane App in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/jane-app/)
+- [Voice Typing & AI Dictation for Practice Better in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/practice-better/)
+- [Voice Typing & AI Dictation for Clio Legal in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/clio-legal/)
+- [Voice Typing & AI Dictation for PracticePanther in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/practicepanther/)
+- [Voice Typing & AI Dictation for MyCase in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/mycase/)
+- [Voice Typing & AI Dictation for ChatGPT in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/chatgpt/)
+- [Voice Typing & AI Dictation for Claude in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/claude/)
+- [Voice Typing & AI Dictation for Perplexity in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/perplexity/)
+- [Voice Typing & AI Dictation for LinkedIn in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/linkedin/)
+- [Voice Typing & AI Dictation for Outlook Web in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/outlook-web/)
+- [Voice Typing & AI Dictation for Word Online in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/word-online/)
+- [Voice Typing & AI Dictation for Confluence in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/confluence/)
+- [Voice Typing & AI Dictation for Linear in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/linear/)
+- [Voice Typing & AI Dictation for Asana in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/asana/)
+- [Voice Typing & AI Dictation for ClickUp in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/clickup/)
+- [Voice Typing & AI Dictation for Trello in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/trello/)
+- [Voice Typing & AI Dictation for Intercom in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/intercom/)
+- [Voice Typing & AI Dictation for Freshdesk in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/freshdesk/)
+- [Voice Typing & AI Dictation for ServiceNow in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/servicenow/)
+- [Voice Typing & AI Dictation for Canvas LMS in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/canvas-lms/)
+- [Voice Typing & AI Dictation for Blackboard in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/blackboard/)
+- [Voice Typing & AI Dictation for Google Classroom in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/google-classroom/)
+- [Voice Typing & AI Dictation for Substack in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/substack/)
+- [Voice Typing & AI Dictation for Medium in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/medium/)
+- [Voice Typing & AI Dictation for WordPress in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/wordpress/)
+- [Voice Typing & AI Dictation for Obsidian Web Clipper in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/obsidian/)
+- [Voice Typing & AI Dictation for Discord Web in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/discord-web/)
+- [Voice Typing & AI Dictation for WhatsApp Web in Chrome](https://voice-to-text.github.io/voice-typing-chrome/voice-typing-for/whatsapp-web/)

@@ -1,0 +1,227 @@
+[
+  {
+    "app_name": "Gmail",
+    "category": "Email",
+    "workflow_benefit": "Dictate full email replies with automatic punctuation and cleanup"
+  },
+  {
+    "app_name": "Google Docs",
+    "category": "Docs",
+    "workflow_benefit": "Hands-free drafting with cleaner AI formatting than built-in voice typing"
+  },
+  {
+    "app_name": "Slack",
+    "category": "Messaging",
+    "workflow_benefit": "Respond to long threads 3x faster than typing"
+  },
+  {
+    "app_name": "Notion",
+    "category": "Workspace",
+    "workflow_benefit": "Capture meeting notes and journal entries inside Notion blocks"
+  },
+  {
+    "app_name": "Jira",
+    "category": "Dev / PM",
+    "workflow_benefit": "Speak bug repro steps and sprint updates right into tickets"
+  },
+  {
+    "app_name": "HubSpot",
+    "category": "CRM",
+    "workflow_benefit": "Log call summaries and follow-up emails hands-free"
+  },
+  {
+    "app_name": "Salesforce",
+    "category": "CRM",
+    "workflow_benefit": "Dictate activity notes straight after client calls"
+  },
+  {
+    "app_name": "Zendesk",
+    "category": "Support",
+    "workflow_benefit": "Draft polite ticket answers faster without wrist strain"
+  },
+  {
+    "app_name": "Epic EHR",
+    "category": "Healthcare",
+    "workflow_benefit": "Browser-based note drafting workflows with cleanup"
+  },
+  {
+    "app_name": "Athenahealth",
+    "category": "Healthcare",
+    "workflow_benefit": "Speed up patient charting in web portals"
+  },
+  {
+    "app_name": "SimplePractice",
+    "category": "Therapy EHR",
+    "workflow_benefit": "Dictate SOAP and progress notes faster"
+  },
+  {
+    "app_name": "TherapyNotes",
+    "category": "Therapy EHR",
+    "workflow_benefit": "Turn spoken session thoughts into structured notes"
+  },
+  {
+    "app_name": "Jane App",
+    "category": "Healthcare",
+    "workflow_benefit": "Fast clinical note dictation for clinics"
+  },
+  {
+    "app_name": "Practice Better",
+    "category": "Health Coaching",
+    "workflow_benefit": "Record client summaries right in the browser"
+  },
+  {
+    "app_name": "Clio Legal",
+    "category": "Legal",
+    "workflow_benefit": "Dictate case notes and client updates inside Clio"
+  },
+  {
+    "app_name": "PracticePanther",
+    "category": "Legal",
+    "workflow_benefit": "Hands-free time entry descriptions and memos"
+  },
+  {
+    "app_name": "MyCase",
+    "category": "Legal",
+    "workflow_benefit": "Voice-type client messages and status logs"
+  },
+  {
+    "app_name": "ChatGPT",
+    "category": "AI Prompting",
+    "workflow_benefit": "Speak rich multi-paragraph prompts cleanly"
+  },
+  {
+    "app_name": "Claude",
+    "category": "AI Prompting",
+    "workflow_benefit": "Brainstorm long structured briefs by voice"
+  },
+  {
+    "app_name": "Perplexity",
+    "category": "AI Search",
+    "workflow_benefit": "Ask detailed follow-up questions hands-free"
+  },
+  {
+    "app_name": "LinkedIn",
+    "category": "Social / Jobs",
+    "workflow_benefit": "Dictate posts, outreach messages, and comments"
+  },
+  {
+    "app_name": "Outlook Web",
+    "category": "Email",
+    "workflow_benefit": "Dictate corporate emails directly in browser Outlook"
+  },
+  {
+    "app_name": "Word Online",
+    "category": "Docs",
+    "workflow_benefit": "Write reports hands-free inside Microsoft 365 Web"
+  },
+  {
+    "app_name": "Confluence",
+    "category": "Docs / Wiki",
+    "workflow_benefit": "Draft team documentation fast by voice"
+  },
+  {
+    "app_name": "Linear",
+    "category": "Dev / PM",
+    "workflow_benefit": "Speak crisp issue descriptions directly in Chrome"
+  },
+  {
+    "app_name": "Asana",
+    "category": "Project Mgmt",
+    "workflow_benefit": "Add task comments and project updates hands-free"
+  },
+  {
+    "app_name": "ClickUp",
+    "category": "Project Mgmt",
+    "workflow_benefit": "Voice-type docs and task notes"
+  },
+  {
+    "app_name": "Trello",
+    "category": "Project Mgmt",
+    "workflow_benefit": "Quick spoken card notes"
+  },
+  {
+    "app_name": "Intercom",
+    "category": "Support",
+    "workflow_benefit": "Speak warm, natural customer replies"
+  },
+  {
+    "app_name": "Freshdesk",
+    "category": "Support",
+    "workflow_benefit": "Resolve support queues faster"
+  },
+  {
+    "app_name": "ServiceNow",
+    "category": "ITSM",
+    "workflow_benefit": "Dictate incident summaries in browser"
+  },
+  {
+    "app_name": "Canvas LMS",
+    "category": "Education",
+    "workflow_benefit": "Voice-type discussion posts and feedback"
+  },
+  {
+    "app_name": "Blackboard",
+    "category": "Education",
+    "workflow_benefit": "Speed up grading feedback and student essays"
+  },
+  {
+    "app_name": "Google Classroom",
+    "category": "Education",
+    "workflow_benefit": "Dictate assignment comments quickly"
+  },
+  {
+    "app_name": "Substack",
+    "category": "Publishing",
+    "workflow_benefit": "Draft newsletter ideas out loud"
+  },
+  {
+    "app_name": "Medium",
+    "category": "Publishing",
+    "workflow_benefit": "Overcome blank-page syndrome with voice drafts"
+  },
+  {
+    "app_name": "WordPress",
+    "category": "CMS",
+    "workflow_benefit": "Dictate blog post first drafts directly in Gutenberg"
+  },
+  {
+    "app_name": "Obsidian Web Clipper",
+    "category": "PKM",
+    "workflow_benefit": "Voice notes into web forms"
+  },
+  {
+    "app_name": "Discord Web",
+    "category": "Messaging",
+    "workflow_benefit": "Speak messages fast in browser channels"
+  },
+  {
+    "app_name": "WhatsApp Web",
+    "category": "Messaging",
+    "workflow_benefit": "Dictate long texts cleanly with punctuation"
+  },
+  {
+    "app_name": "Telegram Web",
+    "category": "Messaging",
+    "workflow_benefit": "Send typed messages by voice instead of voice notes"
+  },
+  {
+    "app_name": "GitHub",
+    "category": "Dev Tools",
+    "workflow_benefit": "Dictate thoughtful PR review comments"
+  },
+  {
+    "app_name": "Upwork",
+    "category": "Freelance",
+    "workflow_benefit": "Speak personalized client proposals faster"
+  },
+  {
+    "app_name": "Google Keep",
+    "category": "Notes",
+    "workflow_benefit": "Instant voice-to-text checklists in Chrome"
+  },
+  {
+    "app_name": "Airtable",
+    "category": "Database",
+    "workflow_benefit": "Fill long-text database records hands-free"
+  }
+]

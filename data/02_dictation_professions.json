@@ -1,0 +1,177 @@
+[
+  {
+    "profession": "Doctors & Physicians",
+    "sector": "Healthcare",
+    "key_benefit": "Speed up browser-based charting and referral letters"
+  },
+  {
+    "profession": "Therapists & Counselors",
+    "sector": "Healthcare",
+    "key_benefit": "Dictate progress notes in SimplePractice/TherapyNotes without burnout"
+  },
+  {
+    "profession": "Nurses & NPs",
+    "sector": "Healthcare",
+    "key_benefit": "Save hours typing shift summaries in web portals"
+  },
+  {
+    "profession": "Physical Therapists",
+    "sector": "Healthcare",
+    "key_benefit": "Hands-free treatment note entry between patients"
+  },
+  {
+    "profession": "Dentists",
+    "sector": "Healthcare",
+    "key_benefit": "Log patient observations faster in cloud practice software"
+  },
+  {
+    "profession": "Lawyers & Attorneys",
+    "sector": "Legal",
+    "key_benefit": "Dictate memos, emails, and case updates at 3x typing speed"
+  },
+  {
+    "profession": "Paralegals",
+    "sector": "Legal",
+    "key_benefit": "Turn spoken summaries into polished correspondence"
+  },
+  {
+    "profession": "Real Estate Agents",
+    "sector": "Property",
+    "key_benefit": "Dictate listing descriptions and buyer follow-ups"
+  },
+  {
+    "profession": "Customer Support Agents",
+    "sector": "Support",
+    "key_benefit": "Reply faster in Zendesk/Intercom with zero wrist fatigue"
+  },
+  {
+    "profession": "Sales Reps (SDR/AE)",
+    "sector": "Sales",
+    "key_benefit": "Log CRM notes in HubSpot/Salesforce immediately after calls"
+  },
+  {
+    "profession": "Journalists",
+    "sector": "Media",
+    "key_benefit": "Draft breaking stories and interview reflections fast"
+  },
+  {
+    "profession": "Authors & Writers",
+    "sector": "Creative",
+    "key_benefit": "Beat writer's block by speaking 130+ words per minute"
+  },
+  {
+    "profession": "Bloggers & Copywriters",
+    "sector": "Marketing",
+    "key_benefit": "Generate natural conversational first drafts by voice"
+  },
+  {
+    "profession": "University Students",
+    "sector": "Education",
+    "key_benefit": "Write essays and forum posts faster with smart punctuation"
+  },
+  {
+    "profession": "Teachers & Professors",
+    "sector": "Education",
+    "key_benefit": "Dictate individualized student grading feedback quickly"
+  },
+  {
+    "profession": "ADHD Professionals",
+    "sector": "Accessibility",
+    "key_benefit": "Capture racing thoughts before they slip away"
+  },
+  {
+    "profession": "RSI & Carpal Tunnel Users",
+    "sector": "Accessibility",
+    "key_benefit": "Work full days inside Chrome without painful typing"
+  },
+  {
+    "profession": "Dyslexic Writers",
+    "sector": "Accessibility",
+    "key_benefit": "Focus on ideas while AI cleans up spelling and punctuation"
+  },
+  {
+    "profession": "Software Engineers",
+    "sector": "Tech",
+    "key_benefit": "Dictate PR descriptions, RFCs, and AI coding prompts"
+  },
+  {
+    "profession": "Product Managers",
+    "sector": "Tech",
+    "key_benefit": "Draft PRDs, Slack updates, and Jira tickets hands-free"
+  },
+  {
+    "profession": "UX Researchers",
+    "sector": "Tech",
+    "key_benefit": "Log fast synthesis thoughts right after interviews"
+  },
+  {
+    "profession": "Recruiters",
+    "sector": "HR",
+    "key_benefit": "Summarize candidate screens straight into ATS fields"
+  },
+  {
+    "profession": "Consultants",
+    "sector": "Business",
+    "key_benefit": "Turn meeting takeaways into crisp client emails"
+  },
+  {
+    "profession": "Accountants",
+    "sector": "Finance",
+    "key_benefit": "Dictate client tax memos and email explanations"
+  },
+  {
+    "profession": "Insurance Adjusters",
+    "sector": "Finance",
+    "key_benefit": "Log detailed claim notes fast in browser forms"
+  },
+  {
+    "profession": "Translators",
+    "sector": "Language",
+    "key_benefit": "Speak target-language drafts faster than typing"
+  },
+  {
+    "profession": "Podcasters",
+    "sector": "Media",
+    "key_benefit": "Dictate show notes and episode descriptions"
+  },
+  {
+    "profession": "Social Media Managers",
+    "sector": "Marketing",
+    "key_benefit": "Capture authentic hooks and captions out loud"
+  },
+  {
+    "profession": "Executive Assistants",
+    "sector": "Operations",
+    "key_benefit": "Draft rapid inbox replies and meeting recaps"
+  },
+  {
+    "profession": "Founders & CEOs",
+    "sector": "Leadership",
+    "key_benefit": "Clear inbox and write memos 3x faster between meetings"
+  },
+  {
+    "profession": "Researchers & PhDs",
+    "sector": "Academia",
+    "key_benefit": "Capture literature notes while reading PDFs"
+  },
+  {
+    "profession": "Virtual Assistants",
+    "sector": "Operations",
+    "key_benefit": "Speed up daily email and documentation tasks"
+  },
+  {
+    "profession": "Architects",
+    "sector": "Design",
+    "key_benefit": "Dictate project updates and client revision notes"
+  },
+  {
+    "profession": "Veterinarians",
+    "sector": "Healthcare",
+    "key_benefit": "Complete cloud clinic SOAP notes hands-free"
+  },
+  {
+    "profession": "Coaches & Mentors",
+    "sector": "Wellness",
+    "key_benefit": "Send thoughtful client recaps straight after sessions"
+  }
+]
