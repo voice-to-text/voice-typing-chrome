@@ -1,4 +1,4 @@
-# Voice Typing in Any Website with AI Punctuation
+# Voice typing in any website with smart punctuation
 
 > Dictate directly into Gmail, Slack, Notion, EHRs, and any Chrome input field with automatic punctuation and AI speech cleanup.
 
