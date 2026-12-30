@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Voice Dictation for Therapists (SimplePractice / TherapyNotes)</title>
-  <meta name="description" content="Practical tips for speeding up daily SOAP and progress notes in web EHRs without paying for pricey dictation suites." />
+  <meta name="description" content="Finish browser-based progress notes, intake summaries, and SOAP/DAP drafts faster with natural dictation and careful clinical review inside Chrome." />
   <link rel="canonical" href="https://voice-to-text.github.io/voice-typing-chrome/guides/therapy-progress-notes-voice/" />
   <link rel="icon" type="image/png" href="../../assets/icon-32.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Voice Dictation for Therapists (SimplePractice / TherapyNotes)" />
-  <meta property="og:description" content="Practical tips for speeding up daily SOAP and progress notes in web EHRs without paying for pricey dictation suites." />
+  <meta property="og:description" content="Finish browser-based progress notes, intake summaries, and SOAP/DAP drafts faster with natural dictation and careful clinical review inside Chrome." />
   <meta property="og:url" content="https://voice-to-text.github.io/voice-typing-chrome/guides/therapy-progress-notes-voice/" />
   <meta property="og:image" content="https://voice-to-text.github.io/voice-typing-chrome/assets/screenshots/screenshot-1.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -19,6 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@700&family=Spectral:wght@400;500&family=Libre+Franklin:wght@500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../assets/style.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Dictation AI: Voice Typing","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Edge, Brave","url":"https://voice-to-text.github.io/voice-typing-chrome/","installUrl":"https://chromewebstore.google.com/detail/edcdiopgodhpogimhkpaoliohjcehjnj","downloadUrl":"https://chromewebstore.google.com/detail/edcdiopgodhpogimhkpaoliohjcehjnj","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Voice typing in any Chrome text field with smart punctuation & AI cleanup","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"4"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Voice Typing in Chrome HIPAA-certified?","acceptedAnswer":{"@type":"Answer","text":"No extension guide replaces your clinic's legal/IT compliance review. Check your organization's policy before dictating PHI."}},{"@type":"Question","name":"Does it help speed up SOAP and DAP narrative sections?","acceptedAnswer":{"@type":"Answer","text":"Yes. Speaking narrative observations naturally speeds up rough charting drafts."}},{"@type":"Question","name":"Why carefully review negations?","acceptedAnswer":{"@type":"Answer","text":"Small speech errors around words like 'no' or 'denies' completely invert clinical meaning; always proofread."}},{"@type":"Question","name":"Does it work on browser-based EHRs?","acceptedAnswer":{"@type":"Answer","text":"Runs inside standard Chrome text fields where clinic policy allows."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free from the Chrome Web Store."}},{"@type":"Question","name":"Should I lock my screen between sessions?","acceptedAnswer":{"@type":"Answer","text":"Yes. Always follow standard clinic workstation privacy practices."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -49,14 +50,14 @@
     <div class="hero-copy">
       <div class="hero-head-group">
         <h1>Faster Progress Notes for Therapists (Browser Guide)</h1>
-        <p class="lead">Practical tips for speeding up daily SOAP and progress notes in web EHRs without paying for pricey dictation suites.</p>
+        <p class="lead">Finish browser-based progress notes, intake summaries, and SOAP/DAP drafts faster with natural dictation and careful clinical review inside Chrome.</p>
         <div class="cta-row">
           <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/edcdiopgodhpogimhkpaoliohjcehjnj?utm_source=github_pages&amp;utm_medium=guide_hero&amp;utm_campaign=voice-to-text__voice-typing-chrome&amp;utm_content=guides-therapy-progress-notes-voice" target="_blank" rel="noopener">Add to Chrome</a>
           <a class="btn btn--secondary" href="../../compare/">Compare alternatives</a>
         </div>
       </div>
       <div class="hero-facts">
-        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Guide</span></div>
+        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Practical guide</span></div>
         <div class="fact-cell"><span class="fact-label">Account needed</span><span class="fact-value">No</span></div>
         <div class="fact-cell"><span class="fact-label">Chrome Store</span><span class="fact-value">5.0 / 5 (4)</span></div>
       </div>
@@ -70,7 +71,7 @@
           </div>
         </div>
         <div class="slab-preview">
-          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Guide</span></div>
+          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Chrome workflow guide</span></div>
           <div class="preview-row"><span class="preview-key">Price</span><span class="preview-val">Free ($0)</span></div>
           <div class="preview-row"><span class="preview-key">Browser</span><span class="preview-val">Chrome, Edge, Brave</span></div>
         </div>
@@ -83,10 +84,39 @@
 </section>
 <section class="sheet sheet--paper-2">
   <div class="container">
+      <div class="section-head">
+        <h2>Key things to know</h2>
+        <p>Updated December 2026 for Dictation AI in Chrome. Follow these practical guidelines inside Chrome, Edge, or Brave to save time and avoid common mistakes.</p>
+      </div>
+    <div class="grid-2">
+      <div class="well"><h3>Cut after-session charting fatigue</h3><p>Dictating narrative impressions right after sessions reduces late-evening typing backlogs.</p></div>
+      <div class="well"><h3>Keep your clinical judgment intact</h3><p>Always review dictated symptoms, risk statements, diagnoses, and dates carefully before signing.</p></div>
+      <div class="well"><h3>Verify organization privacy rules</h3><p>Follow your clinic&#x27;s HIPAA, consent, and BAA policies before using any browser tool with patient-identifying data.</p></div>
+      <div class="well"><h3>Works in web EHR portals</h3><p>Use inside browser text fields where permitted by your practice IT policy.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet">
+  <div class="container">
+      <div class="section-head">
+        <h2>Clinical documentation review checklist</h2>
+        <p>Run through these quick checks in Chrome. Use this quick reference every time you work through this workflow inside your browser tab.</p>
+      </div>
+    <ul class="checklist">
+          <li>Confirm your clinic IT/compliance policy permits browser voice extensions.</li>
+          <li>Avoid speaking unnecessary patient names when drafting templates locally.</li>
+          <li>Double-check all dates, session durations, CPT codes, and risk assessments.</li>
+          <li>Review automated punctuation around clinical negations (&#x27;no suicidal ideation&#x27;).</li>
+          <li>Read the signed note once before locking it in the EHR.</li>
+    </ul>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
     <div class="section-head"><h2>Setup in 3 steps</h2><p>Fast setup inside any Chromium browser.</p></div>
     <ol class="grid-3 list-steps">
       <li class="well"><h3>1. Install Dictation AI</h3><p>Add Dictation AI: Voice Typing free from the <a href="https://chromewebstore.google.com/detail/edcdiopgodhpogimhkpaoliohjcehjnj?utm_source=github_pages&amp;utm_medium=guide_steps-inline&amp;utm_campaign=voice-to-text__voice-typing-chrome&amp;utm_content=guides-therapy-progress-notes-voice" target="_blank" rel="noopener">Chrome Web Store</a>.</p></li>
-      <li class="well"><h3>2. Open the target page</h3><p>Visit the site or document covered in this guide.</p></li>
+      <li class="well"><h3>2. Open the target page</h3><p>Load any supported page in a regular Chrome, Edge, or Brave tab.</p></li>
       <li class="well"><h3>3. Run in one click</h3><p>Dictate directly into any Chrome text box with automatic punctuation and AI cleanup. Built for clinicians, therapists, lawyers, and teams working in Gmail, Slack, Jira, SimplePractice, TherapyNotes, Epic, and Clio.</p></li>
     </ol>
     <div class="more-row">
@@ -96,7 +126,20 @@
 </section>
 <section class="sheet">
   <div class="container">
-    <div class="section-head"><h2>Related guides</h2><p>Jump straight into specific workflows.</p></div>
+    <div class="section-head"><h2>Frequently asked questions</h2><p>Common questions about this workflow.</p></div>
+    <div class="faq-list">
+      <div class="faq-item"><h3>Is Voice Typing in Chrome HIPAA-certified?</h3><p>No extension guide replaces your clinic&#x27;s legal/IT compliance review. Check your organization&#x27;s policy before dictating PHI.</p></div>
+      <div class="faq-item"><h3>Does it help speed up SOAP and DAP narrative sections?</h3><p>Yes. Speaking narrative observations naturally speeds up rough charting drafts.</p></div>
+      <div class="faq-item"><h3>Why carefully review negations?</h3><p>Small speech errors around words like &#x27;no&#x27; or &#x27;denies&#x27; completely invert clinical meaning; always proofread.</p></div>
+      <div class="faq-item"><h3>Does it work on browser-based EHRs?</h3><p>Runs inside standard Chrome text fields where clinic policy allows.</p></div>
+      <div class="faq-item"><h3>Is it free?</h3><p>Yes. Free from the Chrome Web Store.</p></div>
+      <div class="faq-item"><h3>Should I lock my screen between sessions?</h3><p>Yes. Always follow standard clinic workstation privacy practices.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
+    <div class="section-head"><h2>Related guides</h2><p>Jump straight into related guides.</p></div>
     <div class="directory-grid">
       <a class="directory-link" href="../../voice-typing-for/gmail/"><span class="dir-name">Gmail</span><span class="dir-meta"></span></a>
       <a class="directory-link" href="../../voice-typing-for/google-docs/"><span class="dir-name">Google Docs</span><span class="dir-meta"></span></a>
