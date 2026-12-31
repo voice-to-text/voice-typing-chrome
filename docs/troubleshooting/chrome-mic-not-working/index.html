@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Fix Chrome Mic Permissions for Voice Typing (Mac/Win)</title>
-  <meta name="description" content="Fast 60-second checklist for blocked permissions, wrong input device, and Bluetooth quirks." />
+  <meta name="description" content="Fix Chrome microphone blocks, silent input devices, and Bluetooth switching issues so voice typing works smoothly every time." />
   <link rel="canonical" href="https://voice-to-text.github.io/voice-typing-chrome/troubleshooting/chrome-mic-not-working/" />
   <link rel="icon" type="image/png" href="../../assets/icon-32.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Fix Chrome Mic Permissions for Voice Typing (Mac/Win)" />
-  <meta property="og:description" content="Fast 60-second checklist for blocked permissions, wrong input device, and Bluetooth quirks." />
+  <meta property="og:description" content="Fix Chrome microphone blocks, silent input devices, and Bluetooth switching issues so voice typing works smoothly every time." />
   <meta property="og:url" content="https://voice-to-text.github.io/voice-typing-chrome/troubleshooting/chrome-mic-not-working/" />
   <meta property="og:image" content="https://voice-to-text.github.io/voice-typing-chrome/assets/screenshots/screenshot-1.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -19,6 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@700&family=Spectral:wght@400;500&family=Libre+Franklin:wght@500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../assets/style.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Dictation AI: Voice Typing","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Edge, Brave","url":"https://voice-to-text.github.io/voice-typing-chrome/","installUrl":"https://chromewebstore.google.com/detail/edcdiopgodhpogimhkpaoliohjcehjnj","downloadUrl":"https://chromewebstore.google.com/detail/edcdiopgodhpogimhkpaoliohjcehjnj","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Voice typing in any Chrome text field with smart punctuation & AI cleanup","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"4"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why did voice typing stop hearing me after switching headphones?","acceptedAnswer":{"@type":"Answer","text":"Chrome may still be pointing at the previous disconnected mic. Pick your active headset inside chrome://settings/content/microphone."}},{"@type":"Question","name":"Where do I check Chrome mic permissions on Mac?","acceptedAnswer":{"@type":"Answer","text":"Open System Settings > Privacy & Security > Microphone and confirm Google Chrome is toggled on."}},{"@type":"Question","name":"Does a physical mute button block Chrome silently?","acceptedAnswer":{"@type":"Answer","text":"Yes. Check inline cable switches and headset boom arms."}},{"@type":"Question","name":"Should I refresh the tab after granting permission?","acceptedAnswer":{"@type":"Answer","text":"Yes. Reload once so the page picks up the new stream."}},{"@type":"Question","name":"Does Voice Typing work on Brave and Edge?","acceptedAnswer":{"@type":"Answer","text":"Yes. Check browser mic settings the same way."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free from the Chrome Web Store."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -49,14 +50,14 @@
     <div class="hero-copy">
       <div class="hero-head-group">
         <h1>Chrome Microphone Not Working for Voice Typing? Fix It</h1>
-        <p class="lead">Fast 60-second checklist for blocked permissions, wrong input device, and Bluetooth quirks.</p>
+        <p class="lead">Fix Chrome microphone blocks, silent input devices, and Bluetooth switching issues so voice typing works smoothly every time.</p>
         <div class="cta-row">
           <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/edcdiopgodhpogimhkpaoliohjcehjnj?utm_source=github_pages&amp;utm_medium=guide_hero&amp;utm_campaign=voice-to-text__voice-typing-chrome&amp;utm_content=troubleshooting-chrome-mic-not-working" target="_blank" rel="noopener">Add to Chrome</a>
           <a class="btn btn--secondary" href="../../compare/">Compare alternatives</a>
         </div>
       </div>
       <div class="hero-facts">
-        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Guide</span></div>
+        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Practical guide</span></div>
         <div class="fact-cell"><span class="fact-label">Account needed</span><span class="fact-value">No</span></div>
         <div class="fact-cell"><span class="fact-label">Chrome Store</span><span class="fact-value">5.0 / 5 (4)</span></div>
       </div>
@@ -70,7 +71,7 @@
           </div>
         </div>
         <div class="slab-preview">
-          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Guide</span></div>
+          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Chrome workflow guide</span></div>
           <div class="preview-row"><span class="preview-key">Price</span><span class="preview-val">Free ($0)</span></div>
           <div class="preview-row"><span class="preview-key">Browser</span><span class="preview-val">Chrome, Edge, Brave</span></div>
         </div>
@@ -83,10 +84,40 @@
 </section>
 <section class="sheet sheet--paper-2">
   <div class="container">
+      <div class="section-head">
+        <h2>Key things to know</h2>
+        <p>Updated December 2026 for Dictation AI in Chrome. Follow these practical guidelines inside Chrome, Edge, or Brave to save time and avoid common mistakes.</p>
+      </div>
+    <div class="grid-2">
+      <div class="well"><h3>Check browser site permission</h3><p>Confirm the active site or extension is allowed to access your microphone inside Chrome settings.</p></div>
+      <div class="well"><h3>Check OS privacy panel</h3><p>On macOS and Windows, Chrome itself must have microphone access enabled in system privacy settings.</p></div>
+      <div class="well"><h3>Verify the active input device</h3><p>Laptop docks and Bluetooth earbuds often swap the default input mic silently.</p></div>
+      <div class="well"><h3>Reload the tab once</h3><p>After changing permissions or plugging in a headset, refresh your target tab once.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet">
+  <div class="container">
+      <div class="section-head">
+        <h2>6-step fix for Chrome mic issues</h2>
+        <p>Run through these quick checks in Chrome. Use this quick reference every time you work through this workflow inside your browser tab.</p>
+      </div>
+    <ul class="checklist">
+          <li>Open chrome://settings/content/microphone and pick your active mic.</li>
+          <li>Check macOS System Settings (Privacy &amp; Security &gt; Microphone) or Windows Sound Settings.</li>
+          <li>Verify the mic is not physically muted by a headset switch.</li>
+          <li>Test briefly in a fresh tab after reloading.</li>
+          <li>Disconnect and reconnect Bluetooth earbuds if audio dropped.</li>
+          <li>Check that no other call tab is holding exclusive mic control.</li>
+    </ul>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
     <div class="section-head"><h2>Setup in 3 steps</h2><p>Fast setup inside any Chromium browser.</p></div>
     <ol class="grid-3 list-steps">
       <li class="well"><h3>1. Install Dictation AI</h3><p>Add Dictation AI: Voice Typing free from the <a href="https://chromewebstore.google.com/detail/edcdiopgodhpogimhkpaoliohjcehjnj?utm_source=github_pages&amp;utm_medium=guide_steps-inline&amp;utm_campaign=voice-to-text__voice-typing-chrome&amp;utm_content=troubleshooting-chrome-mic-not-working" target="_blank" rel="noopener">Chrome Web Store</a>.</p></li>
-      <li class="well"><h3>2. Open the target page</h3><p>Visit the site or document covered in this guide.</p></li>
+      <li class="well"><h3>2. Open the target page</h3><p>Load any supported page in a regular Chrome, Edge, or Brave tab.</p></li>
       <li class="well"><h3>3. Run in one click</h3><p>Dictate directly into any Chrome text box with automatic punctuation and AI cleanup. Built for clinicians, therapists, lawyers, and teams working in Gmail, Slack, Jira, SimplePractice, TherapyNotes, Epic, and Clio.</p></li>
     </ol>
     <div class="more-row">
@@ -96,7 +127,20 @@
 </section>
 <section class="sheet">
   <div class="container">
-    <div class="section-head"><h2>Related guides</h2><p>Jump straight into specific workflows.</p></div>
+    <div class="section-head"><h2>Frequently asked questions</h2><p>Common questions about this workflow.</p></div>
+    <div class="faq-list">
+      <div class="faq-item"><h3>Why did voice typing stop hearing me after switching headphones?</h3><p>Chrome may still be pointing at the previous disconnected mic. Pick your active headset inside chrome://settings/content/microphone.</p></div>
+      <div class="faq-item"><h3>Where do I check Chrome mic permissions on Mac?</h3><p>Open System Settings &gt; Privacy &amp; Security &gt; Microphone and confirm Google Chrome is toggled on.</p></div>
+      <div class="faq-item"><h3>Does a physical mute button block Chrome silently?</h3><p>Yes. Check inline cable switches and headset boom arms.</p></div>
+      <div class="faq-item"><h3>Should I refresh the tab after granting permission?</h3><p>Yes. Reload once so the page picks up the new stream.</p></div>
+      <div class="faq-item"><h3>Does Voice Typing work on Brave and Edge?</h3><p>Yes. Check browser mic settings the same way.</p></div>
+      <div class="faq-item"><h3>Is it free?</h3><p>Yes. Free from the Chrome Web Store.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
+    <div class="section-head"><h2>Related guides</h2><p>Jump straight into related guides.</p></div>
     <div class="directory-grid">
       <a class="directory-link" href="../../voice-typing-for/gmail/"><span class="dir-name">Gmail</span><span class="dir-meta"></span></a>
       <a class="directory-link" href="../../voice-typing-for/google-docs/"><span class="dir-name">Google Docs</span><span class="dir-meta"></span></a>
